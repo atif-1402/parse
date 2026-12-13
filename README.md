@@ -12,6 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/atif-1402/parse" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux only">
   <img src="https://img.shields.io/badge/stdlib-only-2ea44f" alt="standard library only">
+  <a href="https://toolindex.org/tools/parse-1a21e6e7/"><img src="https://toolindex.org/badges/parse-1a21e6e7.svg" alt="Listed in ToolIndex" width="180" height="23"></a>
 </p>
 
 <p align="center">
